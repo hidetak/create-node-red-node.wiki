@@ -1,5 +1,5 @@
 beta版は以下のコマンドでnpmにpublishします。
 
 ```
-$ npm publish --tag beta
+$ npm publish --tag beta --tag latest
 ```
